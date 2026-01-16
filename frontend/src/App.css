@@ -1,0 +1,207 @@
+/* Global Variables */
+:root {
+    --ios-blue: #007AFF;
+    --ios-bg: #F2F2F7;
+    --ios-text: #000000;
+    --ios-text-secondary: #8E8E93;
+    --ios-border: #C6C6C8;
+    --ios-card-bg: #FFFFFF;
+    --ios-font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* Mobile Frame Simulation */
+.mobile-frame {
+    width: 100%;
+    max-width: 390px;
+    /* Max width of large phone */
+    background-color: var(--ios-bg);
+    min-height: 100vh;
+    position: relative;
+    overflow-x: hidden;
+    box-shadow: 0 0 50px rgba(0, 0, 0, 0.5);
+    margin: 0 auto;
+    /* Center the frame */
+}
+
+/* Header styles removed */
+
+/* Containers */
+.ios-container {
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    min-height: calc(100vh - 44px);
+    /* Adjust for header */
+}
+
+.ios-section {
+    padding: 1rem;
+    margin-bottom: 1rem;
+}
+
+.ios-section-title {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    color: var(--ios-text-secondary);
+    margin-bottom: 0.5rem;
+    padding-left: 1rem;
+}
+
+.ios-card {
+    background-color: var(--ios-card-bg);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+/* Inputs */
+.ios-input-group {
+    padding: 0 1rem;
+}
+
+.ios-input-row {
+    display: flex;
+    align-items: center;
+    border-bottom: 0.5px solid var(--ios-border);
+    padding: 0.8rem 0;
+}
+
+.ios-input-row:last-child {
+    border-bottom: none;
+}
+
+.ios-input-row label {
+    width: 100px;
+    font-size: 1rem;
+}
+
+.ios-input-row input {
+    flex: 1;
+    border: none;
+    font-size: 1rem;
+    outline: none;
+    background: transparent;
+}
+
+.ios-input {
+    width: 100%;
+    padding: 1rem;
+    font-size: 1rem;
+    border: 1px solid #E5E5EA;
+    /* Light border by default */
+    border-radius: 12px;
+    background-color: white;
+    box-sizing: border-box;
+}
+
+.ios-input:focus {
+    border-color: var(--ios-blue);
+    outline: none;
+}
+
+/* Buttons */
+.ios-button {
+    width: 100%;
+    background-color: var(--ios-blue);
+    color: white;
+    border: none;
+    font-size: 1rem;
+    font-weight: 600;
+    padding: 1rem;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: opacity 0.2s;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.ios-button:active {
+    opacity: 0.7;
+}
+
+.ios-button:disabled {
+    background-color: #D1D1D6;
+    color: #8E8E93;
+}
+
+/* Grid for Actions */
+.ios-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+
+.ios-action-button {
+    background-color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 1.5rem 1rem;
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: var(--ios-blue);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.ios-action-button:active {
+    background-color: #E5E5EA;
+}
+
+/* Timeline List */
+.ios-list {
+    background-color: white;
+}
+
+.ios-list-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem;
+    border-bottom: 0.5px solid #c6c6c8;
+}
+
+.ios-list-item:last-child {
+    border-bottom: none;
+}
+
+.ios-time {
+    color: var(--ios-text-secondary);
+    font-variant-numeric: tabular-nums;
+}
+
+/* Typography */
+.text-center {
+    text-align: center;
+}
+
+.text-secondary {
+    color: var(--ios-text-secondary);
+}
+
+.text-bold {
+    font-weight: bold;
+}
+
+.text-large {
+    font-size: 1.5rem;
+}
+
+.mb-1 {
+    margin-bottom: 0.5rem;
+}
+
+.mb-2 {
+    margin-bottom: 1rem;
+}
+
+.mb-3 {
+    margin-bottom: 1.5rem;
+}
+
+.mt-auto {
+    margin-top: auto;
+}

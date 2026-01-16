@@ -1,0 +1,29 @@
+:root {
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light;
+  color: #000000;
+  background-color: #F2F2F7; /* iOS Grouped Background Color */
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center; /* Center the mobile frame on desktop */
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: #2c2c2e; /* Dark background outside phone */
+}
+
+#root {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
